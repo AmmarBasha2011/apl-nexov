@@ -1,20 +1,20 @@
 {
-  "name": "nexov",
-  "package": "NeXov",
-  "version": "1.0.0",
-  "title": "مكتبة nexov — مكتبة NeXov للغة APL للغة APL",
-  "description": "مكتبة NeXov للغة APL. كلمات عربية للغة APL تلف حزمة NeXov.",
-  "entry": "nexov_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "NeXov"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nexov"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nexov"
+ "name": "nexov",
+ "package": "NeXov",
+ "version": "1.0.0",
+ "title": "مكتبة nexov للغة APL",
+ "description": "مكتبة NeXov للغة APL. كلمات عربية للغة APL تلف حزمة NeXov.",
+ "entry": "nexov_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "NeXov"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nexov"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nexov"
 }
