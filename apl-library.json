@@ -3,7 +3,7 @@
  "package": "NeXov",
  "version": "1.0.0",
  "title": "مكتبة nexov للغة APL",
- "description": "مكتبة NeXov للغة APL. كلمات عربية للغة APL تلف حزمة NeXov.",
+ "description": "تقطيع البيانات وتوليدها وعرضها بأسماء عربية: المُقطِّعات والأوامر.",
  "entry": "nexov_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
